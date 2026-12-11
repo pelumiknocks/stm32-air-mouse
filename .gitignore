@@ -1,0 +1,9 @@
+# Build output
+Debug/
+Release/
+build/
+
+# IDE settings
+.settings/
+*.launch
+.metadata/
